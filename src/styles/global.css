@@ -1,0 +1,40 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+         /* COLORS */
+
+    --color-red: #FC3314 ;
+    --color-pink: #FFD4D0;
+    --color-dark: #1F1F1F;
+    --color-dark-grey: #8D8D8D;
+    --color-medium-grey: #E1E1E1;
+    --color-grey: #F7F7F7;
+    --color-white: #FFFFFF;
+
+         /* FONTS */
+
+    --font-family-montserrat: "Montserrat", sans-serif;
+    --font-family-inter: "Inter", sans-serif;
+
+    --font-Heading-1: 64px;
+    --font-Heading-1: 48px;
+    --font-Heading-1: 36px;
+
+    --font-body: 20px;
+    --font-body-1: 18px;
+    --font-body-2: 16px;
+    --font-body-3: 14px;
+    --font-body-4: 12px;
+    
+
+
+
+
+
+}
