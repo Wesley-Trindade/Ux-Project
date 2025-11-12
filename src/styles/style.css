@@ -1,1 +1,34 @@
 @import url("./global.css");
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 0;
+    background-color: var( --color-pink);
+
+}
+
+.nav__header ul {
+    display: flex;
+    gap: 32px;
+
+}
+
+.nav__header ul li a {
+    color: var(--color-dark);
+    font-family: var( --font-family-montserrat);
+    font-size: var(--font-body-1);
+    font-weight: 700;
+
+}
+
+.container__btn-header a {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    padding: 12px 24px;
+    font-family: var(--font-family-montserrat);
+    font-size: var( --font-body-2);
+    font-weight: 700;
+
+}
