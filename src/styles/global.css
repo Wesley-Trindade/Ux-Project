@@ -24,7 +24,7 @@
     --font-family-montserrat: "Montserrat", sans-serif;
     --font-family-inter: "Inter", sans-serif;
 
-    /* --font-Heading-1: 64px; */
+    --font-Heading-1: 64px; 
     --font-Heading-2: 48px;
     --font-Heading-3: 36px;
 
@@ -34,4 +34,11 @@
     --font-body-3: 14px;
     --font-body-4: 12px;
     
+}
+
+h2 {
+    color: var(--color-dark);
+    font-family: var(--font-family-montserrat);
+    font-size: var(--font-Heading-3);
+    font-weight: 700;
 }
